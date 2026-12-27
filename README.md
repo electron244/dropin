@@ -85,7 +85,7 @@ e2e/run.py                  every main flow, in two or three real browsers at on
 
 ## Architecture Overview
 
-![DropIn Architecture Diagram](./electron244-dropin-diagram.jpg)
+![DropIn Architecture Diagram](electron244-dropin-diagram.png)
 
 DropIn follows a modular three-layer architecture connecting the React frontend to the Python backend and a central SQLite database.
 
